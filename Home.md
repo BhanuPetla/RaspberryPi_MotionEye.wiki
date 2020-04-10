@@ -19,6 +19,8 @@ Method 3
 [Raspberry Pi Zero W CCTV Camera with motionEyeOS](https://www.raspberrypi-spy.co.uk/2017/04/raspberry-pi-zero-w-cctv-camera-with-motioneyeos/)
 
 Use notepad++ program on windows to generate this file. Make sure you follow all the steps in the following link. 
+
+Best resource on how to generate wpa_supplicant file
 [Method to generate wpa_supplicant file](https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/)
 
 [find country code here](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements)
